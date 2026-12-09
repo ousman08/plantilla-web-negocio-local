@@ -1,5 +1,7 @@
 # Plantilla web para negocio local
 
+**Ver la plantilla en vivo:** https://ousman08.github.io/plantilla-web-negocio-local/
+
 Plantilla reutilizable de página web de una página para negocio local, lista para copiar y adaptar.
 
 Archivo principal: index.html
