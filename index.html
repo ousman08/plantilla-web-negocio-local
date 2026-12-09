@@ -780,6 +780,8 @@
           $$("[data-bind='phoneDisplay']").forEach(function(el){ el.textContent = state.phone; });
           $("#brandInitial").textContent = (state.name.trim().charAt(0) || "N").toUpperCase();
           document.title = state.name + " — " + preset.label + " en " + (state.zone || "tu barrio");
+          var metaDesc = document.querySelector('meta[name="description"]');
+          if (metaDesc) metaDesc.content = state.name + " — " + preset.label + " en " + (state.zone || "tu barrio") + ": servicios, reserva por WhatsApp, horario y contacto.";
           var generic = "Hola " + state.name + ", quiero pedir información. ¿Me podéis atender?";
           $$("[data-wa-link]").forEach(function(a){ a.href = waLink(generic); });
           $$("[data-tel-link]").forEach(function(a){ a.href = "tel:+" + waNumber(); });
